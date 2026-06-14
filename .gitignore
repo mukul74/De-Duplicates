@@ -1,0 +1,5 @@
+venv/
+.vscode/
+build_exe.bat
+build.spec
+__pycache__
